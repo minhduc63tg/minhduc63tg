@@ -1,7 +1,7 @@
 ## Hi, I'm Le Minh Duc 👋
 
 Final-year Software Engineering student at **Industrial University of Ho Chi Minh City (IUH)**.
-Fullstack developer working with **NestJS, Spring Boot, ReactJS and React Native**. Currently looking for a **Fullstack / Mobile Developer Internship** in Ho Chi Minh City.
+Fullstack developer working with **NestJS, Spring Boot, ReactJS and React Native**.
 
 ### 🛠 Tech Stack
 
